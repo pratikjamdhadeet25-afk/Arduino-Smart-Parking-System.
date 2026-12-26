@@ -2,14 +2,6 @@
 
 A prototype smart parking system using an Arduino UNO. The system monitors parking-slot occupancy, indicates slot status using LEDs, displays the number of free slots on a 16x2 I2C LCD, and controls an entry/exit barrier using a servo motor.
 
-## Project photos
-
-Add your project photographs to the `Images/` folder and embed them here, for example:
-
-```md
-![Smart Parking Prototype](Images/smart-parking-front.jpg)
-```
-
 ## Features
 
 - Detects vehicle presence in three parking slots using IR sensors.
