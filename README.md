@@ -69,5 +69,20 @@ Arduino-Smart-Parking-System/
 ```
 
 ## Author
+## Author
 
-Add your name, department, college, and project team members here.
+**Name:** Pratik Jamdhade  
+**Department:** Electronics and Telecommunication Engineering (ENTC)  
+**College:** Pravara Rural Engineering College  
+**Project:** Arduino UNO Based Smart Parking System  
+
+**Skills Used:**
+- Arduino Programming
+- Embedded Systems
+- Electronics and Circuit Design
+- Sensor Interfacing
+- Microcontroller Programming
+
+**GitHub:** https://github.com/pratikjamdhadeet25-afk
+
+
